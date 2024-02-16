@@ -1,8 +1,21 @@
 # Using Unity With GitHub
 
-## Why should you use GitHub?
+## Introduction
+### Why should you use GitHub?
+GitHub is more than just a platform for storing code — it's a powerful tool for collaboration, version control, and project management. Here's why you should consider using GitHub for your Unity projects:
 
-## Using with a new project
+* Collaboration:
+Work together seamlessly with classmates, teammates, or even industry professionals.
+Share your projects with others, gather feedback, and contribute to open-source projects.
+* Version Control:
+Keep track of changes made to your project over time.
+Easily revert to previous versions if something goes wrong or if you want to explore different ideas.
+* Backup and Sync:
+Safeguard your work by storing it in the cloud.
+Access your projects from anywhere and ensure that your progress is always up-to-date.
+
+
+### Using with a new project
 1. Create a new project (Note: if you already have a project, keep scrolling to "Using with a existing project")
 2. If it's open, close the project
 3. Click the three-dots next to your project in the Unity Hub, then Show in Explorer. This will open a Windows Explorer window at the project directory. (Make sure you are in the actual project folder not outside of it!)
@@ -23,7 +36,7 @@
 * Now choose "Add an Existing Repository from your hard drive...," Click Choose and navigate to the Unity project folder where you placed the Git files. Now Add repository!
 
 Congratulations! You have made your first repo! However, we are not done yet... You will see that we have some changes in the window here. Let's Commit them to the repository!
-Commiting on GitHub Desktop
+### Commiting on GitHub Desktop
 1. Review your changes to your project. You can deselect which files you wish to not commit.
 2. Write a Summary of the changes you have made to the project.
 3. Now a description, going into more detail on what changed.
