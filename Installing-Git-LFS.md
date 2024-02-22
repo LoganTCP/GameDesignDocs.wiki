@@ -9,3 +9,9 @@
 * You should now see "Git LFS initialized."
 6. If you have already created a repository for your Unity Game, create the LFS track file.
 * Navigate to your project in PowerShell (```cd path\to\dir```) and run ```git lfs track "*.psd"``` (Note: this will need to be run for every project/repository individually!)
+7. Last step!
+* Open your Github repository on your web browser
+* Click Settings at the top
+* Scroll down to the "Archives" section and make sure ```Include Git LFS objects in archives``` is selected.
+
+You're done! You should now be able to include large files in your GitHub repositories!
