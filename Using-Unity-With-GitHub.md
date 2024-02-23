@@ -16,27 +16,31 @@ Access your projects from anywhere and ensure that your progress is always up-to
 
 
 ### Using with a new project
-1. Create a new project (Note: if you already have a project, keep scrolling to "Using with a existing project")
+1. Create a new project (Note: if you already have a project, you can skip this step.)
 2. If it's open, close the project
 3. Click the three-dots next to your project in the Unity Hub, then Show in Explorer. This will open a Windows Explorer window at the project directory. (Make sure you are in the actual project folder not outside of it!)
+![Show In Explorer Image](image-2.png)
 4. Open GitHub Desktop and create a new repository
-* Select "+ Create a New Repository on your hard drive..."
+* Select "Add > Create New Repository..."
+![Create New Repo Image](image-5.png)
 * Type in a project name you wish (Note: some characters may cause Unity to not open a project unless you change the folder name)
-* If you wish you may create a description of your repository. Take note of the Local path; you will need to navigate here later.
+* If you wish you may create a description of your repository.
+* Take note of the Local path; you will need to navigate here later.
 * A README is a text file users will see when they view your project on GitHub. Selecting "Initialize this repository with a README" is highly recommended!
 * Git ignore are the files you wish to ignore saving to Git (Ex: User settings, Temporary files, and other computer specific files). Choose the Unity template for this.
-* License is a legal document disclosing copyright information of your project. I use GNU, but you can use whatever you feel is best for your project
+* License is a legal document disclosing copyright information of your project. I use GNU, but you can use whatever you feel is best for your project.
+![New Repo Dialog](image-6.png)
 5. Copy the Repo files to your project.
-* Once you create this repo on your computer, you will need to open the file location. Press Repository at the top and choose Show in Explorer, or Crtl + Shift + F on your keyboard.
+* Once you create this repo on your computer, you will need to open the file location. Press Repository at the top and choose Show in Explorer, or Ctrl + Shift + F on your keyboard.
 * Make sure in View > Show that Hidden items is selected! You will now be able to see all of the Git files.
 * Select all of the files in there and copy them.
 * Go back to the file window we opened previously with Unity and paste the files in that directory.
-6. Delete the Teporary repository and open the Unity project.
-* Back in the GitHub window, navigate to Repository > Remove or Crtl + Backspace on your keyboard, make sure to select "Also move this repository to the Recycle Bin," then Remove.
+6. Delete the Temporary repository and open the Unity project.
+* Back in the GitHub window, navigate to Repository > Remove or Ctrl + Backspace on your keyboard, make sure to select "Also move this repository to the Recycle Bin," then Remove.
 * Now choose "Add an Existing Repository from your hard drive...," Click Choose and navigate to the Unity project folder where you placed the Git files. Now Add repository!
 
 Congratulations! You have made your first repo! However, we are not done yet... You will see that we have some changes in the window here. Let's Commit them to the repository!
-### Commiting on GitHub Desktop
+### Committing on GitHub Desktop
 1. Review your changes to your project. You can deselect which files you wish to not commit.
 2. Write a Summary of the changes you have made to the project.
 3. Now a description, going into more detail on what changed.

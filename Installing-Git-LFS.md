@@ -18,7 +18,7 @@
 7. Last step!
 * Open your GitHub repository on your web browser
 * Click Settings at the top
-![alt text](image-4.png)
+![A GitHub Repository](image-4.png)
 * Scroll down to the "Archives" section and make sure ```Include Git LFS objects in archives``` is selected.
 ![Archives Section in GitHub](image-3.png)
 
