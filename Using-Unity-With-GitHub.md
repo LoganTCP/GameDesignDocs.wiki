@@ -32,12 +32,17 @@ Access your projects from anywhere and ensure that your progress is always up-to
 ![New Repo Dialog](image-6.png)
 5. Copy the Repo files to your project.
 * Once you create this repo on your computer, you will need to open the file location. Press Repository at the top and choose Show in Explorer, or Ctrl + Shift + F on your keyboard.
+![Show in explorer image](image-7.png)
 * Make sure in View > Show that Hidden items is selected! You will now be able to see all of the Git files.
+![Hidden Items image](image-8.png)
 * Select all of the files in there and copy them.
 * Go back to the file window we opened previously with Unity and paste the files in that directory.
+![Copy Git files to Unity Project](Copy-Git-Files.gif)
 6. Delete the Temporary repository and open the Unity project.
-* Back in the GitHub window, navigate to Repository > Remove or Ctrl + Backspace on your keyboard, make sure to select "Also move this repository to the Recycle Bin," then Remove.
+* Back in the GitHub window, navigate to Repository > Remove or Ctrl + Backspace on your keyboard, make sure to select "Also move this repository to the Recycle Bin," then Remove. (You may not need to do this if you drag and drop).
+![Remove from GitHub Desktop](image-9.png)
 * Now choose "Add an Existing Repository from your hard drive...," Click Choose and navigate to the Unity project folder where you placed the Git files. Now Add repository!
+![Adding the Unity Project](image-10.png)
 
 Congratulations! You have made your first repo! However, we are not done yet... You will see that we have some changes in the window here. Let's Commit them to the repository!
 ### Committing on GitHub Desktop
@@ -45,5 +50,8 @@ Congratulations! You have made your first repo! However, we are not done yet... 
 2. Write a Summary of the changes you have made to the project.
 3. Now a description, going into more detail on what changed.
 4. Commit to Main! (Note: this may take some time...)
+![Commit Changes](Commit-Changes.gif)
 5. Now Push the changes to GitHub! (This is Publish in the Desktop app)
-YAY! You are now on GitHub!
+![Publish Repo](image-11.png)
+![Publish Screen](image-12.png)
+Congrats! You are now on GitHub!
