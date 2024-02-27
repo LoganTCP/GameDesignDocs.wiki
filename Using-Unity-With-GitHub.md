@@ -46,7 +46,7 @@ Access your projects from anywhere and ensure that your progress is always up-to
 
 Congratulations! You have made your first repo! However, we are not done yet... You will see that we have some changes in the window here. Let's Commit them to the repository!
 ### Committing on GitHub Desktop
-1. Review your changes to your project. You can deselect which files you wish to not commit.
+1. Review your changes to your project. You can deselect which files you wish to not commit. (NOTE: If this is an existing or large project, refer to [Committing with Existing Project](#commitexist))
 2. Write a Summary of the changes you have made to the project.
 3. Now a description, going into more detail on what changed.
 4. Commit to Main! (Note: this may take some time...)
@@ -55,3 +55,12 @@ Congratulations! You have made your first repo! However, we are not done yet... 
 ![Publish Repo](image-11.png)
 ![Publish Screen](image-12.png)
 Congrats! You are now on GitHub!
+<a name="commitexist"></a>
+### Committing With Existing Project
+1. Deselect all of your changes with the check box at the top.
+2. Highlight the first change and scroll down a good chunk. While holding ```Shift``` select a file.
+3. Right-click one of the selected files and click ```Include```
+4. Make an ```Initial Commit 1 of many```
+5. Publish to GitHub
+6. Repeat until all changes have been pushed to GitHub.
+Note: If there is an error, undo the commit and try a smaller selection.
