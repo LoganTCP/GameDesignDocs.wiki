@@ -58,9 +58,12 @@ Congrats! You are now on GitHub!
 <a name="commitexist"></a>
 ### Committing With Existing Project
 1. Deselect all of your changes with the check box at the top.
+![Deselect Changes](Deselect-Changes.gif)
 2. Highlight the first change and scroll down a good chunk. While holding ```Shift``` select a file.
+![Select Changes](Select-Changes.gif)
 3. Right-click one of the selected files and click ```Include```
+![Include Changes](Include-Changes.gif)
 4. Make an ```Initial Commit 1 of many```
 5. Publish to GitHub
-6. Repeat until all changes have been pushed to GitHub.
+6. Repeat until all changes have been pushed to GitHub.  
 Note: If there is an error, undo the commit and try a smaller selection.
