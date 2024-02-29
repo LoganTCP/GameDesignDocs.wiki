@@ -1,4 +1,3 @@
-# Installing Git LFS for higher file sizes
 ## Why would you want Git LFS?
 * By default, GitHub only allows a single file's size to be 100mb or lower. To get around this restriction, we use Git LFS. This uses a track file to only download these large files when you checkout a branch, instead of downloading it when you clone or fetch the repository. For Unity, this is pretty much a necessity!
 ## How do you install it?

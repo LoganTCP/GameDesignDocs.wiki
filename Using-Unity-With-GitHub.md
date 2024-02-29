@@ -1,5 +1,3 @@
-# Using Unity With GitHub
-
 ## Introduction
 ### Why should you use GitHub?
 GitHub is more than just a platform for storing code — it's a powerful tool for collaboration, version control, and project management. Here's why you should consider using GitHub for your Unity projects:

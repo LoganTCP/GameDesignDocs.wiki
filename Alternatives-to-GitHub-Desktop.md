@@ -1,5 +1,3 @@
-# Alternatives to GitHub Desktop
-
 Included in this page:
 * Git CLI
 * Visual Studio Code
