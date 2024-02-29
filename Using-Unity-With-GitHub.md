@@ -56,7 +56,8 @@ Congratulations! You have made your first repo! However, we are not done yet... 
 ![Publish Screen](image-12.png)
 Congrats! You are now on GitHub!
 <a name="commitexist"></a>
-### Committing With Existing Project
+### Committing With Existing Project  
+You may notice that when you try to publish, or push, a ton of changes to your GitHub repo, you will get an error. GitHub has a bandwidth limit (how much data in total transmitted) which will stop you in the middle of pushing. To get around this, you have to commit these changes in stages. Select a chunk of changes, commit, push, repeat. Let's get started!
 1. Deselect all of your changes with the check box at the top.
 ![Deselect Changes](Deselect-Changes.gif)
 2. Highlight the first change and scroll down a good chunk. While holding ```Shift``` select a file.
@@ -64,6 +65,8 @@ Congrats! You are now on GitHub!
 3. Right-click one of the selected files and click ```Include```
 ![Include Changes](Include-Changes.gif)
 4. Make an ```Initial Commit 1 of many```
+![make Initial Commit](<Commit Changes.gif>)
 5. Publish to GitHub
+![Push to GitHub](<Push to GitHub.gif>)
 6. Repeat until all changes have been pushed to GitHub.  
 Note: If there is an error, undo the commit and try a smaller selection.
