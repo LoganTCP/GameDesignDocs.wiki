@@ -53,7 +53,7 @@ Congratulations! You have made your first repo! However, we are not done yet... 
 ![Commit Changes](Commit-Changes.gif)
 5. Now Push the changes to GitHub! (This is Publish in the Desktop app)
 ![Publish Repo](image-11.png)
-![Publish Screen](image-12.png)
+![Publish Screen](image-12.png)  
 Congrats! You are now on GitHub!
 <a name="commitexist"></a>
 ### Committing With Existing Project  
