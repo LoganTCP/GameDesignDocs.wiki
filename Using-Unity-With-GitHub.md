@@ -26,7 +26,7 @@ Access your projects from anywhere and ensure that your progress is always up-to
 * Take note of the Local path; you will need to navigate here later.
 * A README is a text file users will see when they view your project on GitHub. Selecting "Initialize this repository with a README" is highly recommended!
 * Git ignore are the files you wish to ignore saving to Git (Ex: User settings, Temporary files, and other computer specific files). Choose the Unity template for this.
-* License is a legal document disclosing copyright information of your project. I use GNU, but you can use whatever you feel is best for your project.
+* License is a legal document disclosing copyright information of your project. I use GNU, but you can use whatever you feel is best for your project.  
 ![New Repo Dialog](image-6.png)
 5. Copy the Repo files to your project.
 * Once you create this repo on your computer, you will need to open the file location. Press Repository at the top and choose Show in Explorer, or Ctrl + Shift + F on your keyboard.
