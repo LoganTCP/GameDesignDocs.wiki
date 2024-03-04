@@ -47,7 +47,7 @@ Congratulations! You have made your first repo! However, we are not done yet... 
 1. Review your changes to your project. You can deselect which files you wish to not commit. (NOTE: If this is an existing or large project, refer to [Committing with Existing Project](#commitexist))
 2. Write a Summary of the changes you have made to the project.
 3. Now a description, going into more detail on what changed.
-4. Commit to Main! (Note: this may take some time...)
+4. Commit to Main! (Note: this may take some time...) If you see a pop-up about Git LFS, refer to [Installing Git LFS](https://github.com/LoganTCP/GameDesignDocs/wiki/Installing-Git-LFS)
 ![Commit Changes](Commit-Changes.gif)
 5. Now Push the changes to GitHub! (This is Publish in the Desktop app)
 ![Publish Repo](image-11.png)
